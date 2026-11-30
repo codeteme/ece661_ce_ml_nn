@@ -225,3 +225,6 @@ __marimo__/
 hw_2/data/
 hw_3/gpt2-wikitext-2/
 hw_3/gpt2-lora-wikitext-2/
+hw_4/data/
+hw_5/data/
+.DS_Store
